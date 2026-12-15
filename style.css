@@ -1,0 +1,303 @@
+/* GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff8fb;
+    color: #4b2437;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+.navbar h2 {
+    color: #922b55;
+}
+
+.navbar h2 span {
+    color: #d77a9b;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4b2437;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d63375;
+}
+
+.music-buttons button {
+    background-color: #922b55;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+
+/* HOME SECTION */
+
+.hero {
+    height: 400px;
+    background:
+    linear-gradient(rgba(65, 15, 40, 0.55),
+                    rgba(65, 15, 40, 0.55)),
+    url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600")
+    center/cover;
+
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+}
+
+.hero-text h3 {
+    font-style: italic;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #d63375;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+
+/* ABOUT US */
+
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+.about h1,
+.services h1,
+.gallery h1,
+.contact h1,
+.media-section h1 {
+    color: #922b55;
+}
+
+
+/* JAVASCRIPT BUTTONS */
+
+.javascript-section {
+    text-align: center;
+    background-color: #fff0f5;
+    padding: 30px;
+}
+
+.javascript-section button {
+    background-color: #d63375;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    margin: 10px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.javascript-section button:hover {
+    background-color: #922b55;
+}
+
+#result {
+    font-weight: bold;
+    color: #922b55;
+}
+
+
+/* MEDIA SECTION */
+
+.media-section {
+    padding: 40px;
+    text-align: center;
+    background-color: #fff8fb;
+}
+
+.media-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.media-box {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    border: 1px solid #f0c6d6;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(100, 30, 60, 0.08);
+    width: 90%;
+    max-width: 1000px;
+    text-align: left;
+}
+
+.media-container .media-box {
+    flex: 1 1 400px;
+}
+
+.media-box h2 {
+    color: #a31550;
+}
+
+.media-box audio {
+    width: 100%;
+}
+
+.media-box video {
+    max-height: 350px;
+    border-radius: 8px;
+}
+
+.media-box iframe {
+    border: none;
+    border-radius: 8px;
+}
+
+
+/* SERVICES SECTION */
+
+.services {
+    padding: 40px;
+    text-align: center;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(100, 30, 60, 0.12);
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.service-card h2 {
+    color: #a31550;
+    font-size: 20px;
+}
+
+
+/* GALLERY SECTION */
+
+.gallery {
+    padding: 40px;
+    text-align: center;
+    background-color: #fff0f5;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+}
+
+.contact p {
+    font-size: 16px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #501b36;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .service-container,
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+}
